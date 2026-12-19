@@ -1,0 +1,6 @@
+{
+  "name": "Maleo Scan",
+  "description": "Aplikasi Android pemindai dan koreksi Lembar Jawaban Scan (LJS) otomatis berbasis OMR dan OpenCV secara offline untuk guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

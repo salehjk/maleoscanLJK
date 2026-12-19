@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Maleo Scan</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_ujian">Ujian</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_rekap">Rekap</string>
+    <string name="nav_lainnya">Lainnya</string>
+    <string name="cd_logo_maleo">Logo Maleo Scan</string>
+    <string name="cd_kembali">Kembali</string>
+    <string name="cd_kamera_flash">Lampu kilat kamera</string>
+    <string name="cd_ambil_foto">Pindai lembar jawaban</string>
+    <string name="cd_pilih_galeri">Pilih gambar dari galeri</string>
+    <string name="cd_impor_pdf">Impor file PDF LJS</string>
+    <string name="cd_hapus">Hapus</string>
+    <string name="cd_edit">Ubah</string>
+    <string name="cd_unduh">Unduh</string>
+    <string name="cd_tambah">Tambah</string>
+</resources>
